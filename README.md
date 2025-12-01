@@ -122,19 +122,9 @@ Used in the marginal tax calculation across slabs.
 
 ---
 
-## 🔮 Possible Extensions
-- Import income/expense data from CSV
-- Export report as PDF or JSON
-- Support multiple tax regimes
-- Add categories for items
-- Graphical interface for reports
-
----
-
 ## 👥 Group Members
-- *Add your group members here*
+- *EG/2020/4111 - Perera G.A.L.S.*
+- *EG/2020/4113 - Perera K.R.D.*
+- *EG/2020/4225 - Suraweera S.A.Y.A.*
+- *EG/2020/4330 - Sheshan K.H.N.*
 
----
-
-## 📝 License
-This project is for academic/educational use.
